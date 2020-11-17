@@ -1,5 +1,3 @@
-# Timeline
-
 ## [Current Issue Board](https://github.com/users/kevidigi/projects/2)
 
 ## November
