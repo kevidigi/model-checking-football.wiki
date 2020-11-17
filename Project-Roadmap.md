@@ -1,4 +1,4 @@
-## [Current Issue Board](https://github.com/users/kevidigi/projects/2)
+## [Current Issue Board](https://github.com/kevidigi/model-checking-football/projects/1)
 
 ## November
 
