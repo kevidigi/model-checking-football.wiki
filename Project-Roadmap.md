@@ -2,7 +2,7 @@
 
 ## November
 
-* Generate models based on Wyscout/Statsbomb data and the [Uppsala/Friends of Tracking 'Mathematical Modelling of Football'](https://uppsala.instructure.com/courses/28112) course
+* Generate models based on Wyscout/Statsbomb data and the [Friends of Tracking 'Mathematical Modelling of Football'](https://uppsala.instructure.com/courses/28112) course
 * Study Probabilistic Model Checking
 * Work through PRISM model checker tutorials
 
